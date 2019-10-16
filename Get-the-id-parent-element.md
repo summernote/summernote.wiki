@@ -49,4 +49,10 @@ Hi! I want add to elfinder call from summernote and i dont know how do it, i hav
 
 /////////////////////////////////////////////////////////////////////////////////////////
 When i call elfinder from button, i can't get id my textarea, because call summernote get from class ".summernote", but i have a few textarea and in callback "context" no id there is no id to which I could make a binding for further work. how to get in this case the identifier textarea?
-             
+
+this solution does not suit me
+https://github.com/Studio-42/elFinder/wiki/Integration-with-Multiple-Summernote-(fixed-functions)
+I call elfeinder another method 
+$(document).ready(function() {
+$('#elfinder').elfinder({});
+});
